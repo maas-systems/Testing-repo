@@ -1,0 +1,21 @@
+name: My First Pipeline
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Build Stage
+        run: echo "Build completed successfully"
+
+      - name: Test Stage
+        run: echo "Testing completed successfully"
+
+      - name: Deploy Stage
+        run: echo "Deployment completed successfully"
