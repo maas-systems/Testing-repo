@@ -1,0 +1,10 @@
+name: Push Demo
+on:
+  push:
+    branches: [main]
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Triggered by a push"
